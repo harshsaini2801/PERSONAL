@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables - HTML Tutorial</title>
+    <style>
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f5;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    color: #e23744;
+    margin-bottom: 30px;
+    font-size: 35px;
+}
+
+/* Table Styling */
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Table Header */
+thead {
+    background-color: #e23744;
+    color: white;
+}
+
+th {
+    padding: 18px;
+    font-size: 18px;
+}
+
+/* Table Data */
+td {
+    padding: 16px;
+    font-size: 16px;
+    color: #333;
+    border-bottom: 1px solid #eee;
+}
+
+/* Alternate Row Colors */
+tbody tr:nth-child(even) {
+    background-color: #fff0f0;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+    background-color: #ffdada;
+    transition: 0.3s;
+}
+
+/* Last Row Border */
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    table {
+        width: 100%;
+    }
+
+    th, td {
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <h1>Tables in HTML</h1>
+    <table>
+        <thead>
+            <!-- Head of the table -->
+            <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+<!-- Body of the table -->
+        <tbody>
+            <tr>
+                <td>Harsh</td>
+                <td>Web Developer</td>
+                <td>$50,000</td>
+            </tr>
+            <tr>
+                <td>Rohit</td>
+                <td>Software helper</td>
+                <td>$6,000</td>
+            </tr>   
+            <tr>
+                <td>Shivam</td>
+                <td>AI Engineer</td>
+                <td>$6,000</td>
+            </tr>   
+            <tr>
+                <td>HARRY</td>
+                <td>AI/MLEngineer</td>
+                <td>$60,000</td>
+            </tr>   
+            <tr>
+                <td>THANK</td>
+                <td colspan="2">YOU</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

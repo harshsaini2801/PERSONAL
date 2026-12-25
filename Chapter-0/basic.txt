@@ -1,0 +1,64 @@
+# Basic HTML Structure – Line-by-Line Explanation
+
+```html
+<!DOCTYPE html>
+```
+**Explanation:** Declares that this document uses HTML5. It tells the browser which version of HTML is being used.
+
+```html
+<html lang="en">
+```
+**Explanation:** The `<html>` tag is the root element of an HTML document. `lang="en"` specifies that the language of the webpage is English.
+
+```html
+<head>
+```
+**Explanation:** The `<head>` tag contains information about the webpage, such as its title, character encoding, and other metadata. This information is generally not displayed on the webpage.
+
+```html
+<meta charset="UTF-8">
+```
+**Explanation:** Defines the character encoding as UTF-8, which supports almost all languages, letters, numbers, and symbols.
+
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+```
+**Explanation:** Makes the webpage responsive by adjusting its width according to the device's screen size, such as mobile, tablet, or computer.
+
+```html
+<title>Document</title>
+```
+**Explanation:** Sets the title of the webpage, which appears in the browser tab.
+
+```html
+</head>
+```
+**Explanation:** Closes the head section and indicates that the webpage's metadata section has ended.
+
+```html
+<body>
+```
+**Explanation:** The `<body>` tag contains all the visible content of a webpage, such as headings, paragraphs, images, links, and buttons.
+
+```html
+</body>
+```
+**Explanation:** Closes the body section and indicates that the visible content of the webpage has ended.
+
+```html
+</html>
+```
+**Explanation:** Closes the HTML document and indicates the end of the webpage structure.
+
+---
+
+## Important Points
+
+1. HTML stands for HyperText Markup Language.
+2. HTML is used to create the structure of webpages.
+3. HTML is not a programming language; it is a markup language.
+4. Most HTML elements have an opening tag and a closing tag.
+5. The `<head>` section contains webpage information.
+6. The `<body>` section contains visible webpage content.
+7. HTML tags are written inside angle brackets `<>`.
+8. `<!DOCTYPE html>` is a declaration, not an HTML tag.

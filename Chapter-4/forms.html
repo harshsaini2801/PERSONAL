@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+
+<body>
+    <h1>HTML Forms</h1>
+    <form action="/submit.php">
+        <div>
+            <label for="name">Name:</label>
+            <input id="name" type="text" placeholder="Enter your name" required>
+        </div>
+        <div>
+            <label for="phone">Phone:</label>
+            <input id="phone" type="phone" placeholder="Enter your phone no" required>
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input id="email" type="email" placeholder="Enter your email" required>
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input id="password" type="password" placeholder="Enter your password" required >
+        </div>
+        <div>
+            <label for="gender">Gender</label>
+            <select id="gender" required>
+                <option value="" disabled selected>Select Gender></option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+        </div> 
+        <!-- Radio buttons for subscription plan   -->
+        <div>
+            <p>Subscription plan</p>
+            <input id="basic" type="radio" name="subscription" value="basic">
+            <label for="basic">Basic</label>
+            <input id="premium" type="radio" name="subscription" value="premium">
+            <label for="premium">Premium</label>
+            <input id="vip" type="radio" name="subscription" value="vip">
+            <label for="vip">VIP</label>
+        </div>
+        <!-- Checkbox for agreeing to terms -->
+         <div>
+            <input id="terms" type="checkbox"  required>
+            <label for="terms">I agree to the terms and conditions</label>
+         </div>
+        <!-- Text area for comments -->
+        <div>
+            <label for="comments">Comments</label>
+            <textarea id="comments" placeholder="Enter your comments" rows="4"></textarea>
+        </div>
+        <!-- Submit button  -->
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+    <!-- Forms end here  -->
+</body>
+</html>
